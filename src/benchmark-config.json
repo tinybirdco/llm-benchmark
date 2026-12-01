@@ -682,7 +682,8 @@
       "models": [
         "gemini-pro-latest",
         "gemini-flash-latest",
-        "gemini-hydrogen-latest"
+        "gemini-hydrogen-latest",
+        "gemini-carbon-latest"
       ]
     },
     "~moonshotai": {
