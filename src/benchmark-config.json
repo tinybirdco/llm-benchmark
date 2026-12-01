@@ -687,7 +687,8 @@
     },
     "~moonshotai": {
       "models": [
-        "kimi-latest"
+        "kimi-latest",
+        "kimi-pro-latest"
       ]
     },
     "~z-ai": {
