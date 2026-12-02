@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-26T08:27:34.741Z",
-  "total_count": 160,
+  "generated_at": "2026-12-02T08:34:35.181Z",
+  "total_count": 161,
   "models": [
     {
       "provider": "google",
@@ -1280,6 +1280,14 @@
       "modelId": "morph/morph-v3-fast:batch",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-11-26T08:27:34.741Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "scaledown",
+      "model": "toolcall:free",
+      "modelId": "scaledown/toolcall:free",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-02T08:34:35.181Z",
       "attempt_count": 1
     }
   ]
