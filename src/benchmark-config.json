@@ -660,7 +660,8 @@
       "models": [
         "deepseek-v4-flash-latest",
         "deepseek-pro-latest",
-        "deepseek-flash-latest"
+        "deepseek-flash-latest",
+        "deepseek-flash-latest:tee"
       ]
     },
     "~x-ai": {
