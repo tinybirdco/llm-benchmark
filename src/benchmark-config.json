@@ -313,7 +313,8 @@
         "glm-5.3-prime",
         "glm-5.3-flashx",
         "glm-5.3-flashx-legal",
-        "glm-5.4"
+        "glm-5.4",
+        "glm-5.3-flash:tee"
       ]
     },
     "nvidia": {
