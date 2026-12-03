@@ -772,7 +772,8 @@
     },
     "recursive": {
       "models": [
-        "flint-v1.0:free"
+        "flint-v1.0:free",
+        "flint-v1.1:free"
       ]
     },
     "particle-ai": {
