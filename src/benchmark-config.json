@@ -701,7 +701,8 @@
     "~z-ai": {
       "models": [
         "glm-latest",
-        "glm-flash-latest"
+        "glm-flash-latest",
+        "glm-flash-latest:tee"
       ]
     },
     "dots-studio": {
