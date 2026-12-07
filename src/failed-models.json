@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T08:24:37.355Z",
-  "total_count": 163,
+  "generated_at": "2026-12-07T08:29:51.715Z",
+  "total_count": 164,
   "models": [
     {
       "provider": "google",
@@ -1304,6 +1304,14 @@
       "modelId": "anthropic/claude-mythos-5.2",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-06T08:24:37.355Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-mythos-5.1",
+      "modelId": "anthropic/claude-mythos-5.1",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-07T08:29:51.715Z",
       "attempt_count": 1
     }
   ]
