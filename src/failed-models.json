@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T08:29:51.715Z",
-  "total_count": 164,
+  "generated_at": "2026-12-08T08:27:13.933Z",
+  "total_count": 165,
   "models": [
     {
       "provider": "google",
@@ -1312,6 +1312,14 @@
       "modelId": "anthropic/claude-mythos-5.1",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-07T08:29:51.715Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "stealth",
+      "model": "tinsel-alpha",
+      "modelId": "stealth/tinsel-alpha",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-08T08:27:13.933Z",
       "attempt_count": 1
     }
   ]
