@@ -617,7 +617,8 @@
         "muse-glimmer-30b",
         "muse-wonder",
         "muse-spark-open",
-        "muse-ember"
+        "muse-ember",
+        "muse-ember-1.1:free"
       ]
     },
     "thinkingmachines": {
