@@ -374,7 +374,8 @@
         "nova-lite-v1",
         "nova-micro-v1",
         "nova-pro-v1",
-        "ergo-1.0"
+        "ergo-1.0",
+        "ergo-1.0:tee"
       ]
     },
     "inclusionai": {
