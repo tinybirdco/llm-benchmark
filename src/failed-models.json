@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T08:32:21.581Z",
-  "total_count": 166,
+  "generated_at": "2026-12-12T08:29:32.957Z",
+  "total_count": 167,
   "models": [
     {
       "provider": "google",
@@ -1328,6 +1328,14 @@
       "modelId": "openai/gpt-5.6-cyber",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-09T08:32:21.581Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra:batch",
+      "modelId": "openai/gpt-6.3-astra:batch",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-12T08:29:32.957Z",
       "attempt_count": 1
     }
   ]
