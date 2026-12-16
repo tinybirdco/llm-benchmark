@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T08:32:12.355Z",
-  "total_count": 168,
+  "generated_at": "2026-12-16T08:28:09.171Z",
+  "total_count": 169,
   "models": [
     {
       "provider": "google",
@@ -1344,6 +1344,14 @@
       "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-15T08:32:12.355Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "scaledown",
+      "model": "toolcall-fast:free",
+      "modelId": "scaledown/toolcall-fast:free",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-16T08:28:09.171Z",
       "attempt_count": 1
     }
   ]
