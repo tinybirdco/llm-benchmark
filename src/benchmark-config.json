@@ -624,7 +624,8 @@
         "muse-wonder",
         "muse-spark-open",
         "muse-ember",
-        "muse-ember-1.1:free"
+        "muse-ember-1.1:free",
+        "muse-ember-1.1"
       ]
     },
     "thinkingmachines": {
