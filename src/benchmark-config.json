@@ -146,7 +146,8 @@
         "mistral-large-2407",
         "mistral-large-2512",
         "mistral-large-4-0",
-        "mistral-5-flash"
+        "mistral-5-flash",
+        "mistral-5-nano"
       ]
     },
     "openai": {
