@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T08:28:09.171Z",
-  "total_count": 169,
+  "generated_at": "2026-12-19T08:23:07.038Z",
+  "total_count": 170,
   "models": [
     {
       "provider": "google",
@@ -1352,6 +1352,14 @@
       "modelId": "scaledown/toolcall-fast:free",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-16T08:28:09.171Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "google",
+      "model": "gemini-helium:batch",
+      "modelId": "google/gemini-helium:batch",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-19T08:23:07.038Z",
       "attempt_count": 1
     }
   ]
