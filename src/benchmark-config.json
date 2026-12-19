@@ -707,7 +707,8 @@
         "gemini-pro-latest",
         "gemini-flash-latest",
         "gemini-hydrogen-latest",
-        "gemini-carbon-latest"
+        "gemini-carbon-latest",
+        "gemini-helium-latest"
       ]
     },
     "~moonshotai": {
