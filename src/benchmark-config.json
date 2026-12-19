@@ -821,6 +821,11 @@
       "models": [
         "daisyrose-27b"
       ]
+    },
+    "prime-intellect": {
+      "models": [
+        "intellect-4:free"
+      ]
     }
   }
 }
