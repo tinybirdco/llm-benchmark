@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T08:24:01.067Z",
-  "total_count": 171,
+  "generated_at": "2026-12-21T08:29:02.585Z",
+  "total_count": 172,
   "models": [
     {
       "provider": "google",
@@ -1368,6 +1368,14 @@
       "modelId": "qwen/qwen4-35b-a3b:batch",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-20T08:24:01.067Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "amazon",
+      "model": "ergo-1.0:batch",
+      "modelId": "amazon/ergo-1.0:batch",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-21T08:29:02.585Z",
       "attempt_count": 1
     }
   ]
