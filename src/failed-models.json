@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T08:29:02.585Z",
-  "total_count": 172,
+  "generated_at": "2026-12-22T08:27:06.359Z",
+  "total_count": 173,
   "models": [
     {
       "provider": "google",
@@ -1376,6 +1376,14 @@
       "modelId": "amazon/ergo-1.0:batch",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-21T08:29:02.585Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "modelId": "openai/gpt-6.2-cyber",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-22T08:27:06.359Z",
       "attempt_count": 1
     }
   ]
