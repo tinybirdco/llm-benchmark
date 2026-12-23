@@ -718,7 +718,8 @@
     "~moonshotai": {
       "models": [
         "kimi-latest",
-        "kimi-pro-latest"
+        "kimi-pro-latest",
+        "kimi-pro-latest:tee"
       ]
     },
     "~z-ai": {
