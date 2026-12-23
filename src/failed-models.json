@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T08:27:06.359Z",
-  "total_count": 173,
+  "generated_at": "2026-12-23T08:25:58.280Z",
+  "total_count": 174,
   "models": [
     {
       "provider": "google",
@@ -1384,6 +1384,14 @@
       "modelId": "openai/gpt-6.2-cyber",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-22T08:27:06.359Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5.6:batch",
+      "modelId": "anthropic/claude-opus-5.6:batch",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-23T08:25:58.280Z",
       "attempt_count": 1
     }
   ]
