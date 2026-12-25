@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T08:26:56.435Z",
-  "total_count": 175,
+  "generated_at": "2026-12-25T08:25:51.648Z",
+  "total_count": 176,
   "models": [
     {
       "provider": "google",
@@ -1400,6 +1400,14 @@
       "modelId": "anthropic/claude-sonnet-5.6:batch",
       "reason": "Benchmark quality too low (success rate below 20%)",
       "failed_at": "2026-12-24T08:26:56.435Z",
+      "attempt_count": 1
+    },
+    {
+      "provider": "scaledown",
+      "model": "toolcall-fast",
+      "modelId": "scaledown/toolcall-fast",
+      "reason": "Benchmark quality too low (success rate below 20%)",
+      "failed_at": "2026-12-25T08:25:51.648Z",
       "attempt_count": 1
     }
   ]
