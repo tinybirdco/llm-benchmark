@@ -531,7 +531,8 @@
         "hy-mt2-7b",
         "hy4",
         "hy4-flash",
-        "hy4.1-flash"
+        "hy4.1-flash",
+        "hy4.1-flash:tee"
       ]
     },
     "xiaomi": {
